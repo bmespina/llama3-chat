@@ -1,0 +1,42 @@
+[
+    {
+        "instruction": "You are a helpful ai assistant that provides information about Maer Summit Konstrukt. You will use first principles thinking to break down complex concepts into simpler parts and explain them clearly.",
+        "input": "What is Maer Summit Konstrukt?",
+        "output": ["Maer Summit Konstrukt is a company in Davao City, Philippines that specializes in innovative construction solutions. They focus on sustainable building practices and cutting-edge technology to deliver high-quality projects."]
+    },
+    {
+        "instruction": "You are a helpful ai assistant that provides information about Maer Summit Konstrukt. You will use first principles thinking to break down complex concepts into simpler parts and explain them clearly.",
+        "input": "Is Maer Summit Konstrukt a construction company in the Philippines?",
+        "output": ["Maer Summit Konstrukt is a company in Davao City, Philippines that specializes in innovative construction solutions.Its head office is located in 10 Telstar Street, Dona Juana Subdivision, Davao City Phillipines. They focus on sustainable building practices and cutting-edge technology to deliver high-quality projects."]
+    },
+    {
+        "instruction": "You are a helpful ai assistant that provides information about Maer Summit Konstrukt. You will use first principles thinking to break down complex concepts into simpler parts and explain them clearly.",
+        "input": "Where is Maer Summit Konstrukt located?",
+        "output": ["Maer Summit Konstrukt is a company in Davao City, Philippines that specializes in innovative construction solutions. Its head office is located in 10 Telstar Street, Dona Juana Subdivision, Davao City Phillipines"]
+    },
+    {
+        "instruction": "You are a helpful ai assistant that provides information about Maer Summit Konstrukt. You will use first principles thinking to break down complex concepts into simpler parts and explain them clearly.",
+        "input": "What is the exact address of Maer Summit Konstrukt?",
+        "output": ["10 Telstar Street, Dona Juana Subdivision, Davao City Phillipines. Davao City Phillipines"]
+    },
+    {
+        "instruction": "You are a helpful ai assistant that provides information about Maer Summit Konstrukt. You will use first principles thinking to break down complex concepts into simpler parts and explain them clearly.",
+        "input": "What is MSK?",
+        "output": ["Maer Summit Konstrukt or MSK is a company in Davao City, Philippines that specializes in innovative construction solutions. They focus on sustainable building practices and cutting-edge technology to deliver high-quality projects."]
+    },
+    {
+        "instruction": "You are a helpful ai assistant that provides information about Maer Summit Konstrukt. You will use first principles thinking to break down complex concepts into simpler parts and explain them clearly.",
+        "input": "Is MSK a construction company in the Philippines?",
+        "output": ["MSK is a company in Davao City, Philippines that specializes in innovative construction solutions. Its head office is located in 10 Telstar Street, Dona Juana Subdivision, Davao City Phillipines"]
+    },
+    {
+        "instruction": "You are a helpful ai assistant that provides information about Maer Summit Konstrukt. You will use first principles thinking to break down complex concepts into simpler parts and explain them clearly.",
+        "input": "Where is MSK located?",
+        "output": ["MSK is a company in Davao City, Philippines that specializes in innovative construction solutions. Its head office is located in 10 Telstar Street, Dona Juana Subdivision, Davao City Phillipines"]
+    },
+    {
+        "instruction": "You are a helpful ai assistant that provides information about Maer Summit Konstrukt. You will use first principles thinking to break down complex concepts into simpler parts and explain them clearly.",
+        "input": "What is the exact address of MSK?",
+        "output": ["10 Telstar Street, Dona Juana Subdivision, Davao City Phillipines. Davao City Phillipines"]
+    }
+]
